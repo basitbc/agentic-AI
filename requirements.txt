@@ -1,0 +1,6 @@
+langchain
+langgraph
+ipykernel
+python-dotenv
+langchain_groq
+langchain_openai
